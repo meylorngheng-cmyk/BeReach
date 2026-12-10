@@ -1,0 +1,687 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A little birthday surprise filled with memories, music, and love.">
+
+    <title>Our Little Love Story ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts-container" id="hearts"></div>
+
+
+    <!-- WELCOME SCREEN -->
+    <section class="welcome" id="welcome">
+
+        <div class="welcome-card">
+
+            <div class="bow">🎀</div>
+
+            <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>Happy Birthday KOL THOREACH</h1>
+
+            <h2>My Favorite Person ♡</h2>
+
+            <div class="welcome-decoration">
+                🌷 💌 🌷
+            </div>
+
+            <p>
+                I collected some little memories
+                and made something special for you.
+            </p>
+
+            <button class="main-button" type="button" onclick="openSurprise()">
+                Open Your Surprise ♡
+            </button>
+
+            <p class="handwriting">Made with love, just for you.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN BIRTHDAY WEBSITE -->
+    <main id="birthday" class="hidden">
+
+
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+
+            <a href="#home">Our Story ♡</a>
+            <a href="#music">Music</a>
+            <a href="#gallery">Memories</a>
+            <a href="#letter">My Letter</a>
+            <a href="#birthday-cake">Birthday</a>
+
+        </nav>
+
+
+        <!-- HERO SECTION -->
+        <header class="hero" id="home">
+
+            <span class="hero-label">A DAY AS SPECIAL AS YOU</span>
+
+            <h1>
+                Happy Birthday,<br>
+                Be Reach ♡
+            </h1>
+
+            <p>
+                Another year of you being wonderful.
+                Today is your special day!
+            </p>
+
+            <div class="hero-decoration">
+                
+            </div>
+
+            <p class="handwriting">
+                This little website is just for you...
+            </p>
+
+        </header>
+
+
+        <!-- MUSIC PLAYER -->
+        <section class="music-section" id="music">
+
+            <div class="music-card">
+
+                <div class="vinyl-disc">
+                    <div class="vinyl-center">♫</div>
+                </div>
+
+                <div class="music-info">
+
+                    <span class="music-label">NOW PLAYING</span>
+
+                    <h3>Our Birthday Song</h3>
+
+                    <p>A little melody for your special day ♡</p>
+
+                    <div class="music-equalizer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <button
+                    id="musicButton"
+                    type="button"
+                    onclick="toggleMusic()"
+                    aria-label="Play or pause birthday music">
+
+                    ♫ Play Music
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- COUNTDOWN -->
+        <section class="countdown-section">
+
+            <p class="section-label">A SPECIAL DAY</p>
+
+            <h2>Counting Down to Your Birthday ♡</h2>
+
+            <div class="countdown" id="countdown">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+            <p class="handwriting">
+                Every day is special because you are in it.
+            </p>
+
+        </section>
+
+
+        <!-- PHOTO GALLERY -->
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+
+                <span class="section-label">OUR LITTLE WORLD</span>
+
+                <h2>Moments I Want to Keep ♡</h2>
+
+                <p>Every picture holds a little piece of happiness.</p>
+
+            </div>
+
+            <div class="photo-grid">
+
+                <div class="photo-card photo-large">
+
+                    <img src="image/photo_2026-12-10_20-38-37.jpg" alt="Our first memory">
+
+                    <div class="photo-caption">
+                        <span>01 / LITTLE BEGINNINGS</span>
+                        <h3>A little boy with big dreams</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-38-38.jpg" alt="A happy memory together">
+
+                    <div class="photo-caption">
+                        <span>02 / CHILDHOOD DAYS</span>
+                        <h3>Little adventures everywhere ♡</h3>
+                    </div>
+
+                </div>
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-38-39 (2).jpg" alt="A happy memory together">
+
+                    <div class="photo-caption">
+                        <span>03 / HAPPY MOMENTS</span>
+                        <h3>Always full of smiles</h3>
+                    </div>
+
+                </div>
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-38-40.jpg" alt="A happy memory together">
+
+                    <div class="photo-caption">
+                        <span>04 / GROWING UP</span>
+                        <h3>Look how far you've come</h3>
+                    </div>
+
+                </div>
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-44-27.jpg" alt="A happy mem together">
+                    <div class="photo-caption">
+                        <span>05 / SIMPLE JOYS/span>
+                        <h3>Happiness in little things</h3>
+                    </div>
+
+                </div>
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-52-01.jpg" alt="A happy memory together">
+
+                    <div class="photo-caption">
+                        <span>01 / OUR FIRST MEMORIES</span>
+                        <h3>My favorite kind of day</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-52-08.jpg" alt="A special little moment">
+
+                    <div class="photo-caption">
+                        <span>02 / LITTLE MOMENTS</span>
+                        <h3>My favorite kind of day</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-52-04.jpg" alt="A sweet memory">
+
+                    <div class="photo-caption">
+                        <span>03 / SWEET MEMORIES</span>
+                        <h3>Every moment feels special</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="photo-card photo-wide">
+
+                    <img src="image/photo_2026-12-10_20-56-01.jpg" alt="A beautiful memory together">
+
+                    <div class="photo-caption">
+                        <span>04 / OUR LITTLE WORLD</span>
+                        <h3>Laughing through life togetherr</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img src="image/photo_2026-12-10_20-52-06.jpg" alt="Another favorite memory">
+
+                    <div class="photo-caption">
+                        <span>05 / ALWAYS</span>
+                        <h3>My favorite person, always ♡</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="gallery-ending">
+                And many more memories to come... ♡
+            </p>
+
+        </section>
+
+
+        <!-- MEMORY TIMELINE -->
+        <section class="timeline-section">
+
+            <p class="section-label">OUR JOURNEY</p>
+
+            <h2>Little Chapters of Us ♡</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot">♡</div>
+
+                    <div class="timeline-card">
+
+                        <span>CHAPTER 01</span>
+
+                        <h3>The Beginning</h3>
+
+                        <p>
+                            Every beautiful story starts somewhere.
+                            I'm glad ours did.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot">♡</div>
+
+                    <div class="timeline-card">
+
+                        <span>CHAPTER 02</span>
+
+                        <h3>Our Little Memories</h3>
+
+                        <p>
+                            The laughs, the conversations,
+                            and all the little moments.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot">♡</div>
+
+                    <div class="timeline-card">
+
+                        <span>CHAPTER 03</span>
+
+                        <h3>More Beautiful Days</h3>
+
+                        <p>
+                            I hope we continue making
+                            wonderful memories together.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOVE LETTER -->
+        
+<!-- LOVE LETTER -->
+            <section class="letter-section" id="letter">
+
+                <p class="section-label">SOMETHING FROM MY HEART</p>
+
+                <h2>A Little Letter For You 💌</h2>
+
+                <p>There is something I want you to read...</p>
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-paper">
+
+                        <h3>To My Favorite Person ♡</h3>
+
+                        <p>
+                    
+
+Happy Birthday, my love!
+
+I don't know what the future will look like for us, but I hope we can keep trying, learning, and growing together. I know life won't always be easy, but I want you to know that I will always support you and stand by your side through every step.
+
+I hope you never stop growing, chasing your dreams, and becoming the person you want to be. I may not be able to give you everything, but I will always encourage you and believe in you.
+
+More than anything, I hope you have a better, happier, and more beautiful life. Seeing you grow, succeed, and find happiness is one of the things that makes me happiest.
+
+Please take care of yourself, believe in your dreams, and never forget how much you are appreciated.
+
+
+With love, always 💗
+
+                        </p>
+
+                        <span>With love, always ♡</span>
+
+                    </div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-front">
+                        <span>For You ♡</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="letter-button"
+                    type="button"
+                    onclick="openLetter()">
+
+                    Open My Letter 💌
+
+                </button>
+
+                <p class="handwriting" id="letterHint">
+                    Click to open your little letter.
+                </p>
+
+            </section>
+
+
+
+        <!-- REASONS -->
+        
+<!-- REASONS SECTION -->
+<section class="reasons-section">
+
+    <div class="reasons-decoration decoration-one">♡</div>
+    <div class="reasons-decoration decoration-two">✿</div>
+    <div class="reasons-decoration decoration-three">✨</div>
+
+    <div class="reasons-heading">
+        <span class="section-label">A FEW LITTLE THINGS</span>
+
+        <h2>Why You're So Special ♡</h2>
+
+        <p>
+            There are a million reasons to appreciate you.
+            Here are just a few...
+        </p>
+    </div>
+
+    <div class="reason-grid">
+
+        <div class="reason-card reason-one">
+            <span class="reason-number">01</span>
+            <div class="reason-icon">🌷</div>
+            <h3>Your Smile</h3>
+            <p>
+                Your smile is one of the little things that makes my day better. Even when life gets busy or difficult, I hope you never lose that beautiful smile. I wish you many more reasons to laugh, enjoy life, and feel happy every day.
+            </p>
+            <span class="reason-footer">A little sunshine ♡</span>
+        </div>
+
+        <div class="reason-card reason-two">
+            <span class="reason-number">02</span>
+            <div class="reason-icon">💗</div>
+            <h3>Your Kindness</h3>
+            <p>
+                I appreciate the way you care, the little things you do, and the person you are. You don't have to do anything special to be appreciated. I hope you always keep your kind heart and never forget that you deserve the same kindness and happiness you give to others.
+            </p>
+            <span class="reason-footer">A beautiful heart ♡</span>
+        </div>
+
+        <div class="reason-card reason-three">
+            <span class="reason-number">03</span>
+            <div class="reason-icon">✨</div>
+            <h3>Your Dreams</h3>
+            <p>
+                I know you have dreams and goals that you want to achieve. I hope you never give up on them, even when the journey becomes difficult. Keep learning, keep trying, and keep growing. I'll always cheer for you and support you as you work towards the life you dream of.
+            </p>
+            <span class="reason-footer">Keep shining ♡</span>
+        </div>
+
+        <div class="reason-card reason-four">
+            <span class="reason-number">04</span>
+            <div class="reason-icon">🧸</div>
+            <h3>Simply Being You</h3>
+            <p>
+                You don't need to be perfect, and you don't need to change yourself to make everyone happy. I appreciate you for who you are, including your little habits, your funny moments, and all the things that make you unique. I hope you continue becoming someone you are proud of.
+            </p>
+            <span class="reason-footer">My favorite person ♡</span>
+        </div>
+
+    </div>
+
+    <p class="reasons-ending">
+        If I listed every reason, this page would never end... ♡
+    </p>
+
+</section>
+
+
+
+        <!-- FUTURE -->
+        
+<!-- FUTURE -->
+<section class="future-section">
+
+    <div class="future-card">
+
+        <span>🌙 ✨ 🌙</span>
+
+        <h2>A Future Full of Little Dreams ♡</h2>
+
+        <p>
+            I don't know exactly what tomorrow will bring,
+            but I hope life gives us many beautiful moments
+            to remember.
+        </p>
+
+        <p>
+            I hope we get to explore new places, achieve
+            our dreams, laugh at silly things, and enjoy
+            even the simplest moments together.
+        </p>
+
+        <p>
+            No matter how life changes, I hope we continue
+            learning, growing, and encouraging each other
+            to become better people.
+        </p>
+
+        <p>
+            I don't ask for a perfect future. I just hope
+            for a happy one, filled with progress,
+            understanding, and memories we can look
+            back on with smiles.
+        </p>
+
+        <p class="handwriting">
+            Let's keep growing, dreaming, and making
+            beautiful memories together. ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+        <!-- BIRTHDAY CAKE -->
+        <section class="cake-section" id="birthday-cake">
+
+            <p class="section-label">MAKE A WISH</p>
+
+            <h2>A Cake Just For You 🎂</h2>
+
+            <p>Sending you the sweetest birthday wishes!</p>
+
+            <div class="cake">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="cake-top"></div>
+
+                <div class="cake-body"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <p class="handwriting">
+                May all your wishes come true ♡
+            </p>
+
+        </section>
+
+
+        <!-- FINAL SURPRISE -->
+        <section class="final-section">
+
+            <div class="final-card">
+
+                <div class="final-decoration">
+                    🎀 💗 🎀
+                </div>
+
+                <h2>One Last Surprise!</h2>
+
+                <p>
+                    I have one more little message
+                    waiting for you.
+                </p>
+
+                <button class="main-button" type="button" onclick="showFinalSurprise()">
+                    Click For Your Surprise ♡
+                </button>
+
+                <div id="finalMessage" class="hidden final-message">
+
+                    <h1>Before You Go, One Last Thing... ♡</h1>
+
+                    <p>
+                        My love,I don't know what the future has planned for us. I don't know where life will take us or what challenges we may have to face. But I hope we never stop trying, understanding each other, and growing together.
+
+I may not have all the answers, and I may not be able to make every difficult day disappear, but I want you to know that I'll always support you. When you feel unsure about yourself, I hope you remember that someone believes in you. When you have a dream, I hope you have the courage to chase it. And when life gets difficult, I hope you never feel that you have to give up on yourself.
+
+I don't need you to be perfect. I just want to see you become the person you've always dreamed of being. I want to see you achieve your goals, discover new things, experience a better life, and find happiness in the little moments.
+
+Your growth, your success, and your happiness mean so much to me. Watching you become stronger, wiser, and happier is one of the things that would make me happiest.
+
+Thank you for being part of my life and for giving me memories that I will always treasure.
+
+Today is your day, so please enjoy it. Celebrate yourself, be proud of how far you've come, and remember that there are still so many beautiful things waiting for you.
+
+Happy Birthday, my favorite person.
+
+Whatever tomorrow brings, I hope we keep choosing to grow, support, and encourage each other.
+
+You deserve a beautiful life, and I sincerely hope you get to live it.
+
+With all my love, always. ♡
+
+One more year older, one more year of becoming the person you're meant to be. I'm cheering for you. 
+                    </p>
+
+                    <h2>Sending you lots of love! 💗</h2>
+
+                    <p class="handwriting">
+                        Your little birthday website was made with love.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>Made with love, just for you ♡</p>
+
+            <span>🌷 💗 🎀</span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- MUSIC FILE -->
+    <audio id="birthdaySong" loop preload="none">
+        <source src="music/birthday-song.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+    </audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
